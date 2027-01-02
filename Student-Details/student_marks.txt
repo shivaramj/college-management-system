@@ -1,0 +1,36 @@
+STUDENT MARKS DETAILS
+
+Student ID: STU001
+Name: Arjun Kumar
+Java: 85
+Python: 90
+Database Management: 88
+Total: 263
+
+Student ID: STU002
+Name: Priya Sharma
+Java: 92
+Python: 87
+Database Management: 95
+Total: 274
+
+Student ID: STU003
+Name: Rahul Raj
+Java: 76
+Python: 82
+Database Management: 79
+Total: 237
+
+Student ID: STU004
+Name: Sneha Devi
+Java: 89
+Python: 94
+Database Management: 91
+Total: 274
+
+Student ID: STU005
+Name: Karthik M
+Java: 81
+Python: 78
+Database Management: 85
+Total: 244
