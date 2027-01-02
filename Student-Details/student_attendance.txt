@@ -1,0 +1,36 @@
+STUDENT ATTENDANCE DETAILS
+
+Student ID: STU001
+Name: Arjun Kumar
+Total Working Days: 100
+Days Present: 92
+Days Absent: 8
+Attendance: 92%
+
+Student ID: STU002
+Name: Priya Sharma
+Total Working Days: 100
+Days Present: 95
+Days Absent: 5
+Attendance: 95%
+
+Student ID: STU003
+Name: Rahul Raj
+Total Working Days: 100
+Days Present: 85
+Days Absent: 15
+Attendance: 85%
+
+Student ID: STU004
+Name: Sneha Devi
+Total Working Days: 100
+Days Present: 98
+Days Absent: 2
+Attendance: 98%
+
+Student ID: STU005
+Name: Karthik M
+Total Working Days: 100
+Days Present: 88
+Days Absent: 12
+Attendance: 88%
